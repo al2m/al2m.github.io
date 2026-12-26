@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>al2m</title>
+  <meta name="description" content="Linux tooling, network utilities, and game mods by al2m.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top">al2m</a>
+      <nav class="site-nav" aria-label="Links">
+        <a href="https://t.me/alowress" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://github.com/al2m" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://modrinth.com/user/al2m" target="_blank" rel="noopener noreferrer">Modrinth</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container stage">
+    <section class="intro">
+      <h1 class="hero-logo" aria-label="al2m">
+        <span class="sr-only">al2m</span>
+        <svg class="al2m-svg" viewBox="0 0 416 132" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="al2m-face" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="65%" stop-color="#e5edf7"/>
+              <stop offset="100%" stop-color="#b9cbe0"/>
+            </linearGradient>
+            <path id="glyph-a" d="M20 112 L56 18 L92 112 M34 80 L78 76"/>
+            <path id="glyph-l" d="M144 20 L124 112 L180 112"/>
+            <path id="glyph-2" d="M210 56 C214 38 260 36 262 56 C264 72 232 86 206 112 L268 112"/>
+            <path id="glyph-m" d="M296 112 L308 22 L344 74 L384 16 L392 114"/>
+          </defs>
+          <g class="glyph g-a">
+            <use href="#glyph-a" class="layer-deep"/>
+            <use href="#glyph-a" class="layer-mid"/>
+            <use href="#glyph-a" class="layer-glitch"/>
+            <use href="#glyph-a" class="layer-face"/>
+          </g>
+          <g class="glyph g-l">
+            <use href="#glyph-l" class="layer-deep"/>
+            <use href="#glyph-l" class="layer-mid"/>
+            <use href="#glyph-l" class="layer-glitch"/>
+            <use href="#glyph-l" class="layer-face"/>
+          </g>
+          <g class="glyph g-2">
+            <use href="#glyph-2" class="layer-deep"/>
+            <use href="#glyph-2" class="layer-mid"/>
+            <use href="#glyph-2" class="layer-glitch"/>
+            <use href="#glyph-2" class="layer-face"/>
+          </g>
+          <g class="glyph g-m">
+            <use href="#glyph-m" class="layer-deep"/>
+            <use href="#glyph-m" class="layer-mid"/>
+            <use href="#glyph-m" class="layer-glitch"/>
+            <use href="#glyph-m" class="layer-face"/>
+          </g>
+        </svg>
+      </h1>
+      <p class="intro-bio">Streamlining the complex. Focused on improving your <span class="qol">Quality of Life</span>.</p>
+    </section>
+
+    <section class="projects" aria-label="Projects">
+      <div class="project-list">
+        <a class="project-item" href="https://github.com/al2m/v2-cli" target="_blank" rel="noopener noreferrer">
+          <span class="project-bg" style="--bg-img: url('assets/v2-cli.jpg')" aria-hidden="true"></span>
+          <div class="project-head">
+            <span class="project-name">v2-cli</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-reveal">
+            <div class="project-reveal-inner">
+              <p class="project-desc">Standalone TUN-only Linux TUI and CLI client for Xray and sing-box with bypass profiles and per-app traffic analytics.</p>
+              <span class="project-meta">Python / Linux</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-item" href="https://modrinth.com/mod/chatfs" target="_blank" rel="noopener noreferrer">
+          <span class="project-bg" style="--bg-img: url('assets/chatfs.png'); --bg-pos: center; --bg-opacity: 0.44;" aria-hidden="true"></span>
+          <div class="project-head">
+            <span class="project-name">ChatFS</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-reveal">
+            <div class="project-reveal-inner">
+              <p class="project-desc">Minecraft mod for Fabric and NeoForge that transfers files and zipped folders through in-game chat without extra ports, complete with an image editor and video player.</p>
+              <span class="project-meta">Java / Minecraft 1.21.x</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="project-item" href="https://github.com/al2m/fckGIA" target="_blank" rel="noopener noreferrer">
+          <span class="project-bg" style="--bg-img: url('assets/fckgia.png'); --bg-pos: center; --bg-opacity: 0.22;" aria-hidden="true"></span>
+          <div class="project-head">
+            <span class="project-name">fckGIA</span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="project-reveal">
+            <div class="project-reveal-inner">
+              <p class="project-desc">Python and Playwright parser for SdamGIA websites supporting both open and private test variants.</p>
+              <span class="project-meta">Python / Playwright</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>al2m</span>
+      <div class="footer-links">
+        <a href="https://t.me/alowress" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://github.com/al2m" target="_blank" rel="noopener noreferrer">github.com/al2m</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="bg.js"></script>
+</body>
+</html>
