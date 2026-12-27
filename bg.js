@@ -332,6 +332,9 @@ function initScene() {
     applyPlanetPosition();
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(w, h, false);
+    if (prefersReduced) {
+      renderer.render(scene, camera);
+    }
   });
 
   function updateShell(timeSec) {
